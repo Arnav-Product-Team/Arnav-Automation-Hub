@@ -1,0 +1,9 @@
+streamlit
+pandas
+openpyxl
+validators
+gspread
+oauth2client
+gspread-formatting
+Pillow
+plotly

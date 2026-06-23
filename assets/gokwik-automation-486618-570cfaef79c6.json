@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "gokwik-automation-486618",
+  "private_key_id": "570cfaef79c62c871e2bf714f27bf19e15787f76",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvQIBADANBgkqhkiG9w0BAQEFAASCBKcwggSjAgEAAoIBAQD4KUE1ckW+7Fyi\n4iau0dLj5HKnVSXIo14j2e3b5MZznr0gFyEjbjcSt75Yu3XQK0gpSnnYt1DcYn5y\nHOKlRNN4UtIqMPQaorPybgtu/BeM77LLm7Tlzmb2yFRB+j6xNZKtlSZz8wKyEzfZ\n2jBryKloocV5Wlli2UHdgq4IYbdcZZEIhdNIAyyxOgYSGaewpkZLnadereTWq7fi\ntlEQNbIFgYIXM23A72pZjrOOcF4oxi0PkxpQp6i84WBVgyU11iGfU3VCv40p+8QQ\n7gN4a6unBVCZUWHey3Efw5+kvRKXF4ll9Oe8AY/ZGaNDCfepxfgmqp6Ty5XuK33v\nlcBtNn1tAgMBAAECggEAF1SL+JINylvFTI9PWX5V22GPgXmVuK2nL/hEKB9zcTMN\nju+tu8hLIPupep6xF+K7Z4P31y7j/FW9xoBxssQfaQxipsXKBTQ7qUFWpz0uNGx9\nvJRrmgx6c9DOOKx/aib7uBoxrpMizNc8S0Mu6/5fv6789jvPJuX+9VJcuZWaNYzf\nHhse4xb+VWUISUB2yQ6Ce+tZe/oEZOozbZWyoR8RY874ZoW+jvgGBOnlrdnbOxHD\nG7g4Kt3Ahjjsf0a+JL9hvABifu2/tihSQFnr4DDSgvD69oV8LpuA05dymSsxCmTT\n2cLj+e9KWMCeEcJcZQHCy/2h82X91FnbmoUDeoSD/wKBgQD8yQ7hMC8y5PBO4Smt\nT4hVw18NYWu8UT8eqd5kh+r+qKeLl+F1rCYrkiWJBbtfC9fpnbsaq9ZAbTJWwkYS\n5ry0MPlR6SsVc9xHt1c8RLRw/aDAFpNuOrz9O1tudcnEzuWIXwxu02+keLcbA3OE\npd6ejzm5+XuSnQ2fx/O/kvO17wKBgQD7USR2KITzlBj7l0Sc+Y8KTeQKKfyRZTgh\nyLEGScnqvbfDUidhpmoQUQoNCkDWPVGo1cDAie0eCcMPM3LC3LypBsWqIvHGKCzs\nK2lr4BWq1KiqCvxL/xz5EDOQ02767rz1/Nny+ej5n0JkhEJ95PBHYeHaM5zKm6yG\nvUklMMz+YwKBgFj1DFZ01XdMl8C6ficuYOUFfvK/gOFhmhvZXZj1N95sTaHTThVS\nApC8upbQvJKDIXVl+400QY6knt1nOq+2IVwsC+Emc/H1tuRKAdoEt5c3uhU/HJzi\n8NUQyWlC7EFlKeNmx4JMx/ISRSWtfj6E/KXB82eeAz2iJURAYmfdeARjAoGACsOb\n8y+jGieytjvxZWPO+5sAdGr99WBHejL1WhaY/mPn1gbTxvvwuQgvjQVuZ36y269k\nFRsTO+EhKKqEdNIthnPSzYm3n0wjOG5XkpZDd1CqdLYJvluL6yMFgmN78mV9VG/j\nCeQoVWC74EBF9Mx0eio4GTdytL7cMd0zn9MqRI8CgYEAu5ajZPg6+9/Lcly2gDB+\nvfxOfzJDg4IPQQhH1cMahib87jF4il53MpkFOGTsKuwH8qOsTmn43YwOuFCgSicw\nsiJBf+Ruz/zYdxs+VTYtLRRgzXscl2lbMgGwnqVlhOAI/+cSmg5rI3V4QpP8e+8n\nuyzkRH8LiBs6FRrc8h4m8WQ=\n-----END PRIVATE KEY-----\n",
+  "client_email": "automategokwikdata@gokwik-automation-486618.iam.gserviceaccount.com",
+  "client_id": "108370377997483959033",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/automategokwikdata%40gokwik-automation-486618.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}

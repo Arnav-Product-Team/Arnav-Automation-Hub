@@ -1,0 +1,15 @@
+.env
+__pycache__/
+*.pyc
+.streamlit/secrets.toml
+data/
+scratch/
+temp/
+
+# Ignore all CSV and Excel files by default
+*.csv
+*.xlsx
+
+# BUT allow files in the assets folder (system reference files)
+!assets/*.csv
+!assets/*.xlsx
