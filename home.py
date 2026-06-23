@@ -1,5 +1,5 @@
 import streamlit as st
-from api.auth_utils import login_user, signup_user, is_valid_domain, logout_user
+from api.auth_utils import login_user, is_valid_domain, logout_user
 import os
 from PIL import Image as _PILImage
 
@@ -278,10 +278,7 @@ def show_home():
             st.write("Powering growth through elite technical automation.")
             st.markdown('</div>', unsafe_allow_html=True)
 
-            tab1, tab2 = st.tabs(["🔒 Secure Login", "📝 Register"])
-
-            with tab1:
-                with st.form("login_form"):
+            with st.form("login_form"):
                     username = st.text_input("Username", placeholder="Enter your username")
                     password = st.text_input("Password", type="password", placeholder="Enter your password")
                     submit = st.form_submit_button("AUTHENTICATE", use_container_width=True)
@@ -296,25 +293,6 @@ def show_home():
                                 st.rerun()
                             else:
                                 st.error(f"Authentication Failed: {message}")
-
-            with tab2:
-                st.markdown("""
-                    <div style="
-                        background: rgba(197,160,89,0.08);
-                        border: 1px solid rgba(197,160,89,0.35);
-                        border-radius: 12px;
-                        padding: 1.5rem 2rem;
-                        margin-top: 1rem;
-                    ">
-                        <p style="color:#C5A059; font-weight:700; font-size:1rem; margin-bottom:0.5rem; letter-spacing:1px;">🔑 DEMO ACCESS CREDENTIALS</p>
-                        <p style="color:#FFFFFF; margin:0;"><strong>Username:</strong> ArnavAggarwal</p>
-                        <p style="color:#FFFFFF; margin:0;"><strong>Password:</strong> 30September</p>
-                        <p style="color:#8B9BB4; font-size:0.8rem; margin-top:0.8rem;">
-                            Use these credentials on the Login tab to access the platform.
-                            Self-registration is currently disabled.
-                        </p>
-                    </div>
-                """, unsafe_allow_html=True)
 
 # Define Pages for Navigation
 home_page = st.Page(show_home, title="Home", icon=":material/home:", default=True)

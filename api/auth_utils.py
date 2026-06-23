@@ -67,10 +67,6 @@ def login_user(username: str, password: str):
     return False, "Invalid username or password."
 
 
-def signup_user(email: str, password: str):
-    """Registration is disabled — all users must use the shared demo account."""
-    return False, "Registration is disabled. Please use the shared demo credentials."
-
 
 def logout_user():
     st.session_state.user = None
