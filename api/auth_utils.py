@@ -22,6 +22,7 @@ def check_auth():
     """
     Checks if the user is authenticated.
     If not, stops execution and shows a professional Restricted Access message.
+    If authenticated, renders the System Logout button in the sidebar.
     """
     if "user" not in st.session_state or st.session_state.user is None:
         st.markdown("""
@@ -53,6 +54,10 @@ def check_auth():
             </div>
         """, unsafe_allow_html=True)
         st.stop()
+    else:
+        # Show logout button in sidebar on every protected page
+        if st.sidebar.button("System Logout", use_container_width=True):
+            logout_user()
 
 
 def get_current_user():
