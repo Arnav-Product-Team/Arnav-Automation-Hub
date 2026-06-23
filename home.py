@@ -265,9 +265,7 @@ def show_home():
             st.image(LOGO_PATH, width=120)
             st.markdown('<p style="text-align:center; color:#8B9BB4; font-size:0.75rem; letter-spacing:2px; text-transform:uppercase;">© 100 Days — Internal Use Only</p>', unsafe_allow_html=True)
 
-        if st.sidebar.button("System Logout", use_container_width=True):
-            logout_user()
-            
+        
     else:
         # Glassmorphism Login Container
         cols = st.columns([1, 2, 1])
@@ -317,5 +315,10 @@ if "user" in st.session_state and st.session_state.user:
     }, expanded=True)
 else:
     pg = st.navigation([home_page], expanded=True)
+
+# Show logout button in sidebar on every page when logged in
+if "user" in st.session_state and st.session_state.user:
+    if st.sidebar.button("System Logout", use_container_width=True):
+        logout_user()
 
 pg.run()

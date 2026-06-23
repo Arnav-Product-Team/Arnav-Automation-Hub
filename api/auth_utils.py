@@ -54,10 +54,6 @@ def check_auth():
             </div>
         """, unsafe_allow_html=True)
         st.stop()
-    else:
-        # Show logout button in sidebar on every protected page
-        if st.sidebar.button("System Logout", use_container_width=True):
-            logout_user()
 
 
 def get_current_user():
