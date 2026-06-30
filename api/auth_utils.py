@@ -2,8 +2,8 @@ import streamlit as st
 
 # ─── Dummy Credentials ────────────────────────────────────────────────────────
 # Single hard-coded demo account — no external DB required.
-DUMMY_USERNAME = "ArnavAggarwal"
-DUMMY_PASSWORD = "30September"
+DUMMY_USERNAME = "100Days Admin"
+DUMMY_PASSWORD = "100days@1234"
 
 
 class _DummyUser:
