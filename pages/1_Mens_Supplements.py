@@ -165,7 +165,15 @@ with tabs[2]:
             df_g['Product Name'] = df_g['Product Name'].astype(str).str.strip()
             df_s['Name'] = df_s['Name'].astype(str).str.strip()
             df_s['Lineitem name'] = df_s['Lineitem name'].astype(str).str.strip()
-            
+
+            # Shopify only fills order-level columns (Created at, UTM source/medium, etc.)
+            # on the first line-item row of each order; later line items are blank in the
+            # raw export. Fill them per order so every line item keeps the order's date/UTM.
+            order_level_cols = ['Created At', 'Utm Source', 'Utm Medium']
+            for col in order_level_cols:
+                if col in df_s.columns:
+                    df_s[col] = df_s.groupby('Name')[col].transform(lambda s: s.ffill().bfill())
+
             # Create sequence numbers per order to allow 1-to-1 mapping
             df_g['row_num'] = df_g.groupby('Shopify Order Name').cumcount()
             df_s['row_num'] = df_s.groupby('Name').cumcount()
